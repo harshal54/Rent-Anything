@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Rent Anything",
+    "slug": "rentanything",
+    "scheme": "rentanything",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0E1538"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rentanything.app",
+      "infoPlist": {
+        "CFBundleDisplayName": "Rent Anything",
+        "CFBundleName": "Rent Anything",
+        "NSCameraUsageDescription": "Capture rental item photos and KYC verification documents.",
+        "NSPhotoLibraryUsageDescription": "Upload photos of your rental items and KYC documents.",
+        "NSLocationWhenInUseUsageDescription": "Discover available rental equipment near your location.",
+        "NSFaceIDUsageDescription": "Unlock your RentAnything account securely with Face ID."
+      }
+    },
+    "android": {
+      "package": "com.rentanything.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E1538",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-image-picker",
+      "expo-location",
+      "expo-notifications",
+      "expo-local-authentication"
+    ]
+  }
+}
